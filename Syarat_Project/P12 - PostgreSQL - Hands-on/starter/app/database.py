@@ -10,3 +10,7 @@ class Base(DeclarativeBase):
     pass
 
 # TODO: fungsi get_db() yang membuka Session(engine) dan yield
+def get_db():
+    """Dependency FastAPI: satu Session per request, selalu ditutup setelah selesai."""
+    with Session(engine) as db:
+        yield db
