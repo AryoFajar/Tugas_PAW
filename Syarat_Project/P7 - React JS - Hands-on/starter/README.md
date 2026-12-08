@@ -10,7 +10,7 @@
 | Batas SKS (Soal 2.1) | 20 + 1 = **21 SKS** |
 | Warna utama (Soal 3.2) | `--utama: hsl(36 × 2, 60%, 40%) = hsl(72, 60%, 40%)` |
 
-Aplikasi KRS kecil dengan Next.js 15 (App Router) dan React 19, dibuat dari `Syarat_Project/P7 - React JS - Hands-on/starter/`.
+Aplikasi KRS kecil dengan Next.js 15 (App Router) dan React 19. Semua TODO di folder `starter/` ini sudah dikerjakan.
 
 ## Menjalankan
 
@@ -24,7 +24,7 @@ Buka `http://localhost:3000`.
 ## Struktur
 
 ```
-HandsOn-P7-PAW/
+starter/
 ├── app/
 │   ├── globals.css            # --utama hsl(72, 60%, 40%), gaya menu, tabel, formulir
 │   ├── layout.js              # KrsProvider + MenuAtas (Soal 4)
