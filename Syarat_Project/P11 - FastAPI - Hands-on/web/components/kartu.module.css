@@ -1,0 +1,41 @@
+/* Soal 1.1: gaya .kartu: bingkai var(--utama), sudut 8px, padding, jarak bawah 12px, hover */
+.kartu {
+  border: 2px solid var(--utama);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  background: white;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kartu:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgb(0 0 0 / 0.15);
+}
+
+.diambil {
+  background: hsl(72, 60%, 94%);
+}
+
+.nama {
+  margin: 0 0 4px;
+  font-size: 1.15rem;
+}
+
+.nama a {
+  color: var(--utama);
+  text-decoration: none;
+}
+
+.nama a:hover {
+  text-decoration: underline;
+}
+
+.info {
+  margin: 0 0 10px;
+  color: #444;
+}
+
+.kode {
+  font-family: monospace;
+}
